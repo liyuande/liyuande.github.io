@@ -8,9 +8,9 @@ Open `index.html` in a browser. The page, portrait, styles, and navigation scrip
 
 Edit the profile, news, publications, education, and honors in `index.html`. Update the layout in `styles.css` and the portrait in `assets/yuan-li.jpg`. The DOI and conference links in the publication titles lead to the respective paper records.
 
-## Design credits
+## Template
 
-The page adapts Yi Ren’s [AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io) layout and the typography, author sidebar, and publication list used on [Lixin Liu’s homepage](https://github.com/LLXSD/LLXSD.github.io). The static HTML and local stylesheet work without a Jekyll build. The template’s MIT notice is in [licenses/AcadHomepage.txt](licenses/AcadHomepage.txt).
+This site is based on the [AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io) template.
 
 ## Future private analytics
 

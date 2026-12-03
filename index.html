@@ -137,5 +137,14 @@
   </main>
 
   <footer class="footer"><span>© 2026 Yuan Li</span> <a href="#top">Back to top</a></footer>
+  <script>
+    if (location.origin === "https://liyuande.github.io") {
+      const beacon = document.createElement("script");
+      beacon.type = "module";
+      beacon.src = "https://static.cloudflareinsights.com/beacon.min.js";
+      beacon.dataset.cfBeacon = '{"token":"08fbda563573485e8180fcf2832f5b74"}';
+      document.body.appendChild(beacon);
+    }
+  </script>
 </body>
 </html>

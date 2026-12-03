@@ -12,8 +12,10 @@ Edit the profile, news, publications, education, and honors in `index.html`. Upd
 
 This site is based on the [AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io) template.
 
-## Future private analytics
+## Private analytics preview
 
-The local preview collects no analytics. When the site goes online, a backend or hosting service with access logs can count successful page requests by day. Exclude image, stylesheet, script, and bot requests from page-view totals. Counting clicks on individual paper links would require a separate event.
+Run `python preview.py` from this directory (Python 3.9+). Open [the homepage](http://127.0.0.1:8765/) for a counted visit and [the owner dashboard](http://127.0.0.1:8766/) to see the results. Both ports listen only on this computer. The dashboard uses the username `admin` and a generated password in `%LOCALAPPDATA%\YuanLiHomepage\admin-password.txt` on Windows. The startup message shows the exact file path. Restarting the server preserves the password and the SQLite database. Press Ctrl+C to stop a foreground session.
 
-If IP information is needed, collect it on the serving infrastructure and store it separately from the website files. Limit access to the logs and reports to the site owner through an authenticated dashboard. Decide whether truncated IPs suffice and how long the logs should be kept before enabling collection.
+Each successful homepage GET counts once, including refreshes. Assets, section jumps, dashboard requests, HEAD requests, and recognizable crawler user agents are excluded. The dashboard shows daily totals for the last 30 Beijing calendar dates and the latest 100 visits with their timestamps and connection IPs. Daily totals persist. IP records older than 30 days are cleared on startup, hourly while running, and before showing the dashboard. Credentials and records stay outside the checkout.
+
+Opening the HTML file directly or serving the static files on GitHub Pages bypasses this service. During local preview the connection IP is normally `127.0.0.1`. Counting future public traffic requires routing homepage requests through a deployed backend and configuring its trusted proxy, if any. The local preview ignores forwarding headers.

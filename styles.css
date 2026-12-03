@@ -106,7 +106,8 @@ a:hover { color: #163567; }
   list-style: none;
 }
 .profile-links li { margin: 0; }
-.profile-links .role, .profile-links .location { display: none; }
+.profile-links .role { display: none; }
+.profile-links .location { flex-basis: 100%; }
 .profile-links a, .profile-links .detail {
   display: flex;
   align-items: center;
@@ -117,6 +118,7 @@ a:hover { color: #163567; }
 .profile-links a:hover { text-decoration: underline; }
 .profile-links a { min-height: 2.25rem; }
 .profile-links .icon { flex: none; width: 1.55rem; height: 1.55rem; }
+.profile-links .location .icon { width: 1.2rem; height: 1rem; }
 .profile-links .link-label {
   position: absolute;
   width: 1px;
@@ -148,6 +150,7 @@ a:hover { color: #163567; }
   font: 700 .9rem/1.5 Monaco, Consolas, "Lucida Console", monospace;
   white-space: nowrap;
 }
+.authors { display: block; }
 .authors strong { text-decoration: underline; text-underline-offset: .14em; }
 .footer {
   display: flex;

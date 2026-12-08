@@ -76,6 +76,7 @@ a:hover { color: #163567; }
 .menu-toggle { display: none; }
 
 .layout {
+  font-size: 1.0667rem;
   max-width: var(--page-width);
   margin: 1rem auto 0;
   padding-inline: 1rem;
@@ -149,7 +150,6 @@ a:hover { color: #163567; }
   font: 700 .9rem/1.5 Monaco, Consolas, "Lucida Console", monospace;
   white-space: nowrap;
 }
-.paper-title, .authors { font-size: 1.0667rem; }
 .authors { display: block; }
 .authors strong { text-decoration: underline; text-underline-offset: .14em; }
 .footer {

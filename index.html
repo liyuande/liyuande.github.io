@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Yuan Li is a Ph.D. student at BUPT studying cross-datacenter networking and RDMA.">
   <meta name="referrer" content="no-referrer">
-  <meta name="city-collector" content="https://yuan-li-city-collect.city-map.workers.dev/visit">
   <title>Yuan Li – Homepage</title>
   <link rel="stylesheet" href="styles.css">
   <script src="navigation.js" defer></script>
@@ -158,12 +157,6 @@
       beacon.dataset.cfBeacon = '{"token":"08fbda563573485e8180fcf2832f5b74"}';
       document.body.appendChild(beacon);
 
-      const cityCollector = document.querySelector('meta[name="city-collector"]');
-      if (cityCollector) {
-        fetch(cityCollector.content, {
-          method: "POST", credentials: "omit", keepalive: true, referrerPolicy: "no-referrer"
-        }).catch(() => {});
-      }
     }
   </script>
 </body>

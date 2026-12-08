@@ -141,7 +141,7 @@ a:hover { color: #163567; }
   padding-left: 2rem;
 }
 .content li { margin-bottom: .5rem; }
-.news-list time, .degree-date { font-style: italic; }
+.news-list time, .news-list li > strong:last-child, .degree-date { font-style: italic; }
 .venue {
   padding-inline: .28em;
   background: #03228d;

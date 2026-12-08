@@ -156,6 +156,13 @@
       beacon.src = "https://static.cloudflareinsights.com/beacon.min.js";
       beacon.dataset.cfBeacon = '{"token":"08fbda563573485e8180fcf2832f5b74"}';
       document.body.appendChild(beacon);
+
+      const cityCollector = document.querySelector('meta[name="city-collector"]');
+      if (cityCollector) {
+        fetch(cityCollector.content, {
+          method: "POST", credentials: "omit", keepalive: true, referrerPolicy: "no-referrer"
+        }).catch(() => {});
+      }
     }
   </script>
 </body>
